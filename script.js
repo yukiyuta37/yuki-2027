@@ -1,4 +1,4 @@
-const OPEN=Date.UTC(2026,11,31,22); // منتصف ليلة 1/1/2027 بتوقيت القاهرة (UTC+2)
+const OPEN=Date.UTC(2026,11,31,22,20); // 00:20 بتوقيت القاهرة 1/1/2027
 const LATER=Date.UTC(2027,11,31,22);
 const $=s=>document.querySelector(s);
 const el=(tag,cls,text,click)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;if(click)e.onclick=click;return e};
